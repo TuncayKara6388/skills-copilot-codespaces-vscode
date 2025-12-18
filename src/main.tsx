@@ -7,6 +7,7 @@ import dayjs from 'dayjs'
 import 'dayjs/locale/tr'
 import App from './App'
 import './index.css'
+import './mock-electron'
 
 dayjs.locale('tr')
 
