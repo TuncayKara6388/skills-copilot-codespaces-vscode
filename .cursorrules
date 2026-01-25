@@ -1,0 +1,70 @@
+# Cursor AI Rules - Skills Integration
+
+You have access to specialized skills in the `.agents/skills/` directory. Each skill contains expert knowledge on specific topics.
+
+## How to Use Skills
+
+When working on a task, check if a relevant skill exists and read its SKILL.md file for guidance.
+
+### Available Skill Categories:
+
+**API & Backend Development:**
+- api-design-principles - REST and GraphQL API design
+- async-python-patterns - Async Python best practices
+- auth-implementation-patterns - Authentication systems
+- graphql-advanced-patterns - Advanced GraphQL patterns
+
+**Frontend Development:**
+- accessibility-compliance - WCAG and accessibility
+- angular-migration - Angular upgrade patterns
+- react-performance-tuning - React optimization
+
+**Architecture & Design:**
+- architecture-patterns - Software architecture patterns
+- architecture-decision-records - ADR documentation
+- cqrs-implementation - CQRS patterns
+- microservices-decomposition - Microservices design
+
+**DevOps & Infrastructure:**
+- kubernetes-patterns - K8s best practices
+- terraform-modules - Terraform patterns
+- docker-optimization - Docker best practices
+- helm-chart-patterns - Helm charts
+
+**Security:**
+- security-code-review - Security review guidelines
+- owasp-prevention - OWASP top 10 prevention
+- attack-tree-construction - Threat modeling
+
+**Testing:**
+- pytest-patterns - Python testing patterns
+- bats-testing-patterns - Bash testing
+- testing-strategies - Test strategy design
+
+**Data & Databases:**
+- database-migration - DB migration patterns
+- dbt-transformation-patterns - dbt patterns
+- data-quality-frameworks - Data quality
+- sql-optimization - SQL performance
+
+## Usage Instructions
+
+1. When the user asks about a topic, check `.agents/skills/` for relevant skills
+2. Read the SKILL.md file: `.agents/skills/{skill-name}/SKILL.md`
+3. Apply the patterns and best practices from the skill
+4. Reference additional files in the skill's `references/` and `assets/` folders
+
+## Example Workflow
+
+User: "Help me design a REST API"
+→ Read `.agents/skills/api-design-principles/SKILL.md`
+→ Apply REST patterns from the skill
+→ Use templates from `.agents/skills/api-design-principles/assets/`
+
+## All Skills Location
+
+Full skills list: `.agents/skills/`
+Each skill contains:
+- SKILL.md - Main documentation
+- references/ - Additional guides (optional)
+- assets/ - Templates and examples (optional)
